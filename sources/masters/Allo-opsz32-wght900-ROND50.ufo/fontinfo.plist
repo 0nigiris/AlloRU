@@ -7,11 +7,11 @@
     <key>capHeight</key>
     <integer>1490</integer>
     <key>copyright</key>
-    <string>Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)</string>
+    <string>Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter). Cyrillic: AlloRU (https://github.com/0nigiris/AlloRU)</string>
     <key>descender</key>
     <integer>-494</integer>
     <key>familyName</key>
-    <string>Allo Variable</string>
+    <string>AlloRU Variable</string>
     <key>italicAngle</key>
     <integer>0</integer>
     <key>openTypeHeadCreated</key>
@@ -38,11 +38,11 @@
     <key>openTypeNameManufacturerURL</key>
     <string>https://joshpuckett.me</string>
     <key>openTypeNamePreferredFamilyName</key>
-    <string>Allo Variable</string>
+    <string>AlloRU Variable</string>
     <key>openTypeNamePreferredSubfamilyName</key>
     <string>opsz32 wght900 ROND50</string>
     <key>openTypeNameUniqueID</key>
-    <string>Allo Variable opsz32 wght900 ROND50</string>
+    <string>AlloRU Variable opsz32 wght900 ROND50</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>
@@ -134,11 +134,11 @@
     <key>postscriptFamilyOtherBlues</key>
     <array/>
     <key>postscriptFontName</key>
-    <string>AlloVariable-opsz32wght900ROND50</string>
+    <string>AlloRUVariable-opsz32wght900ROND50</string>
     <key>postscriptForceBold</key>
     <false/>
     <key>postscriptFullName</key>
-    <string>Allo Variable opsz32 wght900 ROND50</string>
+    <string>AlloRU Variable opsz32 wght900 ROND50</string>
     <key>postscriptIsFixedPitch</key>
     <false/>
     <key>postscriptOtherBlues</key>
@@ -158,7 +158,7 @@
     <key>postscriptWeightName</key>
     <string>Black</string>
     <key>styleMapFamilyName</key>
-    <string>Allo Variable opsz32 wght900 ROND50</string>
+    <string>AlloRU Variable opsz32 wght900 ROND50</string>
     <key>styleMapStyleName</key>
     <string>regular</string>
     <key>styleName</key>

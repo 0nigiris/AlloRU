@@ -30,17 +30,17 @@ def save(font, path):
 
 def friendly_web(variable):
     """The lighter web font (Josh, 2026-11-14): the variable font with roundness fixed at Friendly (50), keeping
-    optical size and weight; about half the size. Its own family, "Allo Variable Friendly", so it never stands in
-    for the full font. Web only (fonts/webfonts/AlloVariableFriendly.woff2)."""
+    optical size and weight; about half the size. Its own family, "AlloRU Variable Friendly", so it never stands in
+    for the full font. Web only (fonts/webfonts/AlloRUVariableFriendly.woff2)."""
     from fontTools.varLib.instancer import instantiateVariableFont
     font = instantiateVariableFont(variable, {'ROND': 50})
     for record in font['name'].names:
         text = record.toUnicode()
-        new = text.replace('AlloVariable', 'AlloVariableFriendly').replace('Allo Variable', 'Allo Variable Friendly')
+        new = text.replace('AlloRUVariable', 'AlloRUVariableFriendly').replace('AlloRU Variable', 'AlloRU Variable Friendly')
         if new != text:
             record.string = new
     font.flavor = 'woff2'
-    web = ROOT / 'fonts/webfonts/AlloVariableFriendly.woff2'
+    web = ROOT / 'fonts/webfonts/AlloRUVariableFriendly.woff2'
     font.save(web)
     return web
 
@@ -308,11 +308,11 @@ ZIP_README = '''
 
   FILES
     fonts/otf/        18 static fonts. Install these on your computer.
-    fonts/variable/   AlloVariable.ttf, for apps with variable fonts.
-                      Its family is "Allo Variable", so it installs
+    fonts/variable/   AlloRUVariable.ttf, for apps with variable fonts.
+                      Its family is "AlloRU Variable", so it installs
                       beside the static fonts.
     fonts/webfonts/   The same fonts as WOFF2, for websites, plus
-                      AlloVariableFriendly.woff2: the variable font
+                      AlloRUVariableFriendly.woff2: the variable font
                       with roundness fixed at Friendly (50). About half
                       the size; it has no ROND axis.
     OFL.txt           The license.
@@ -323,16 +323,16 @@ ZIP_README = '''
 
   WEB
     @font-face {
-      font-family: "Allo";
-      src: url("AlloVariable.woff2") format("woff2");
+      font-family: "AlloRU";
+      src: url("AlloRUVariable.woff2") format("woff2");
       font-weight: 100 900;
     }
-    body { font-family: "Allo", sans-serif; }
+    body { font-family: "AlloRU", sans-serif; }
     /* Optical size follows the font size on its own.
        To keep Text everywhere: font-optical-sizing: none; */
     .round { font-variation-settings: "ROND" 100; }
 
-    Not changing roundness? Use AlloVariableFriendly.woff2 instead:
+    Not changing roundness? Use AlloRUVariableFriendly.woff2 instead:
     about half the size, optical size and weight still work, and
     roundness stays at 50 ("ROND" does nothing).
 
@@ -358,11 +358,11 @@ def main():
         exact_small(variable, CONFIG['smallShift'])
     drop_unreachable(variable)
     smooth_unhinted(variable)
-    files = save(variable, ROOT / 'fonts/variable/AlloVariable.ttf')
+    files = save(variable, ROOT / 'fonts/variable/AlloRUVariable.ttf')
     files.append(friendly_web(variable))
     otfs = {}
     for stem, ufo in statics.items():
-        otfs[stem] = ROOT / 'fonts/otf' / (stem + '.otf')
+        otfs[stem] = ROOT / 'fonts/otf' / (stem.replace('Allo', 'AlloRU', 1) + '.otf')
         otfs[stem].parent.mkdir(parents=True, exist_ok=True)
         otf = compileOTF(ufo, removeOverlaps=False, useProductionNames=False)
         drop_unreachable(otf)
@@ -373,13 +373,13 @@ def main():
     hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
     (ROOT / 'fonts/SHA256SUMS').write_text(''.join(f'{digest}  {name}\n' for name, digest in sorted(hashes.items())))
     files += [ROOT / 'fonts/SHA256SUMS', ROOT / 'OFL.txt']
-    archive = ROOT / f"Allo-{CONFIG['version']}.zip"
+    archive = ROOT / f"AlloRU-{CONFIG['version']}.zip"
     date = time.gmtime(int(os.environ['SOURCE_DATE_EPOCH']))[:6]
     entries = {str(path.relative_to(ROOT)): path.read_bytes() for path in files if path.name != 'SHA256SUMS'}
     entries['README.txt'] = ZIP_README.replace('{version}', CONFIG['version']).replace('{characters}', str(len(variable.getBestCmap()))).encode()
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as z:
         for name, data in sorted(entries.items()):
-            info = zipfile.ZipInfo('Allo-' + CONFIG['version'] + '/' + name, date)
+            info = zipfile.ZipInfo('AlloRU-' + CONFIG['version'] + '/' + name, date)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
             z.writestr(info, data)

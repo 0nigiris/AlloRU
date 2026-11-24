@@ -44,392 +44,392 @@
     </axis>
   </axes>
   <sources>
-    <source filename="masters/Allo-opsz14-wght100-ROND0.ufo" name="14 100 0" familyname="Allo Variable" stylename="opsz14 wght100 ROND0">
+    <source filename="masters/Allo-opsz14-wght100-ROND0.ufo" name="14 100 0" familyname="AlloRU Variable" stylename="opsz14 wght100 ROND0">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght100-ROND50.ufo" name="14 100 50" familyname="Allo Variable" stylename="opsz14 wght100 ROND50">
+    <source filename="masters/Allo-opsz14-wght100-ROND50.ufo" name="14 100 50" familyname="AlloRU Variable" stylename="opsz14 wght100 ROND50">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght100-ROND100.ufo" name="14 100 100" familyname="Allo Variable" stylename="opsz14 wght100 ROND100">
+    <source filename="masters/Allo-opsz14-wght100-ROND100.ufo" name="14 100 100" familyname="AlloRU Variable" stylename="opsz14 wght100 ROND100">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght400-ROND0.ufo" name="14 400 0" familyname="Allo Variable" stylename="opsz14 wght400 ROND0">
+    <source filename="masters/Allo-opsz14-wght400-ROND0.ufo" name="14 400 0" familyname="AlloRU Variable" stylename="opsz14 wght400 ROND0">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght400-ROND50.ufo" name="14 400 50" familyname="Allo Variable" stylename="Regular">
+    <source filename="masters/Allo-opsz14-wght400-ROND50.ufo" name="14 400 50" familyname="AlloRU Variable" stylename="Regular">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght400-ROND100.ufo" name="14 400 100" familyname="Allo Variable" stylename="opsz14 wght400 ROND100">
+    <source filename="masters/Allo-opsz14-wght400-ROND100.ufo" name="14 400 100" familyname="AlloRU Variable" stylename="opsz14 wght400 ROND100">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght580-ROND0.ufo" name="14 580 0" familyname="Allo Variable" stylename="opsz14 wght580 ROND0">
+    <source filename="masters/Allo-opsz14-wght580-ROND0.ufo" name="14 580 0" familyname="AlloRU Variable" stylename="opsz14 wght580 ROND0">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght580-ROND50.ufo" name="14 580 50" familyname="Allo Variable" stylename="opsz14 wght580 ROND50">
+    <source filename="masters/Allo-opsz14-wght580-ROND50.ufo" name="14 580 50" familyname="AlloRU Variable" stylename="opsz14 wght580 ROND50">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght580-ROND50.ufo" name="14 580 10" familyname="Allo Variable" stylename="opsz14 wght580 ROND50" layer="ROND 10">
+    <source filename="masters/Allo-opsz14-wght580-ROND50.ufo" name="14 580 10" familyname="AlloRU Variable" stylename="opsz14 wght580 ROND50" layer="ROND 10">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="10"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght580-ROND50.ufo" name="14 580 30" familyname="Allo Variable" stylename="opsz14 wght580 ROND50" layer="ROND 30">
+    <source filename="masters/Allo-opsz14-wght580-ROND50.ufo" name="14 580 30" familyname="AlloRU Variable" stylename="opsz14 wght580 ROND50" layer="ROND 30">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="30"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght580-ROND100.ufo" name="14 580 100" familyname="Allo Variable" stylename="opsz14 wght580 ROND100">
+    <source filename="masters/Allo-opsz14-wght580-ROND100.ufo" name="14 580 100" familyname="AlloRU Variable" stylename="opsz14 wght580 ROND100">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght900-ROND0.ufo" name="14 900 0" familyname="Allo Variable" stylename="opsz14 wght900 ROND0">
+    <source filename="masters/Allo-opsz14-wght900-ROND0.ufo" name="14 900 0" familyname="AlloRU Variable" stylename="opsz14 wght900 ROND0">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght900-ROND50.ufo" name="14 900 50" familyname="Allo Variable" stylename="opsz14 wght900 ROND50">
+    <source filename="masters/Allo-opsz14-wght900-ROND50.ufo" name="14 900 50" familyname="AlloRU Variable" stylename="opsz14 wght900 ROND50">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght900-ROND50.ufo" name="14 900 10" familyname="Allo Variable" stylename="opsz14 wght900 ROND50" layer="ROND 10">
+    <source filename="masters/Allo-opsz14-wght900-ROND50.ufo" name="14 900 10" familyname="AlloRU Variable" stylename="opsz14 wght900 ROND50" layer="ROND 10">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="10"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght900-ROND50.ufo" name="14 900 30" familyname="Allo Variable" stylename="opsz14 wght900 ROND50" layer="ROND 30">
+    <source filename="masters/Allo-opsz14-wght900-ROND50.ufo" name="14 900 30" familyname="AlloRU Variable" stylename="opsz14 wght900 ROND50" layer="ROND 30">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="30"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz14-wght900-ROND100.ufo" name="14 900 100" familyname="Allo Variable" stylename="opsz14 wght900 ROND100">
+    <source filename="masters/Allo-opsz14-wght900-ROND100.ufo" name="14 900 100" familyname="AlloRU Variable" stylename="opsz14 wght900 ROND100">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght100-ROND0.ufo" name="20 100 0" familyname="Allo Variable" stylename="opsz20 wght100 ROND0">
+    <source filename="masters/Allo-opsz20-wght100-ROND0.ufo" name="20 100 0" familyname="AlloRU Variable" stylename="opsz20 wght100 ROND0">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght100-ROND50.ufo" name="20 100 50" familyname="Allo Variable" stylename="opsz20 wght100 ROND50">
+    <source filename="masters/Allo-opsz20-wght100-ROND50.ufo" name="20 100 50" familyname="AlloRU Variable" stylename="opsz20 wght100 ROND50">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght100-ROND100.ufo" name="20 100 100" familyname="Allo Variable" stylename="opsz20 wght100 ROND100">
+    <source filename="masters/Allo-opsz20-wght100-ROND100.ufo" name="20 100 100" familyname="AlloRU Variable" stylename="opsz20 wght100 ROND100">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght400-ROND0.ufo" name="20 400 0" familyname="Allo Variable" stylename="opsz20 wght400 ROND0">
+    <source filename="masters/Allo-opsz20-wght400-ROND0.ufo" name="20 400 0" familyname="AlloRU Variable" stylename="opsz20 wght400 ROND0">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght400-ROND50.ufo" name="20 400 50" familyname="Allo Variable" stylename="opsz20 wght400 ROND50">
+    <source filename="masters/Allo-opsz20-wght400-ROND50.ufo" name="20 400 50" familyname="AlloRU Variable" stylename="opsz20 wght400 ROND50">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght400-ROND100.ufo" name="20 400 100" familyname="Allo Variable" stylename="opsz20 wght400 ROND100">
+    <source filename="masters/Allo-opsz20-wght400-ROND100.ufo" name="20 400 100" familyname="AlloRU Variable" stylename="opsz20 wght400 ROND100">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght580-ROND0.ufo" name="20 580 0" familyname="Allo Variable" stylename="opsz20 wght580 ROND0">
+    <source filename="masters/Allo-opsz20-wght580-ROND0.ufo" name="20 580 0" familyname="AlloRU Variable" stylename="opsz20 wght580 ROND0">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght580-ROND50.ufo" name="20 580 50" familyname="Allo Variable" stylename="opsz20 wght580 ROND50">
+    <source filename="masters/Allo-opsz20-wght580-ROND50.ufo" name="20 580 50" familyname="AlloRU Variable" stylename="opsz20 wght580 ROND50">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght580-ROND100.ufo" name="20 580 100" familyname="Allo Variable" stylename="opsz20 wght580 ROND100">
+    <source filename="masters/Allo-opsz20-wght580-ROND100.ufo" name="20 580 100" familyname="AlloRU Variable" stylename="opsz20 wght580 ROND100">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght900-ROND0.ufo" name="20 900 0" familyname="Allo Variable" stylename="opsz20 wght900 ROND0">
+    <source filename="masters/Allo-opsz20-wght900-ROND0.ufo" name="20 900 0" familyname="AlloRU Variable" stylename="opsz20 wght900 ROND0">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght900-ROND50.ufo" name="20 900 50" familyname="Allo Variable" stylename="opsz20 wght900 ROND50">
+    <source filename="masters/Allo-opsz20-wght900-ROND50.ufo" name="20 900 50" familyname="AlloRU Variable" stylename="opsz20 wght900 ROND50">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz20-wght900-ROND100.ufo" name="20 900 100" familyname="Allo Variable" stylename="opsz20 wght900 ROND100">
+    <source filename="masters/Allo-opsz20-wght900-ROND100.ufo" name="20 900 100" familyname="AlloRU Variable" stylename="opsz20 wght900 ROND100">
       <location>
         <dimension name="Optical size" xvalue="20"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght100-ROND0.ufo" name="32 100 0" familyname="Allo Variable" stylename="opsz32 wght100 ROND0">
+    <source filename="masters/Allo-opsz32-wght100-ROND0.ufo" name="32 100 0" familyname="AlloRU Variable" stylename="opsz32 wght100 ROND0">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght100-ROND50.ufo" name="32 100 50" familyname="Allo Variable" stylename="opsz32 wght100 ROND50">
+    <source filename="masters/Allo-opsz32-wght100-ROND50.ufo" name="32 100 50" familyname="AlloRU Variable" stylename="opsz32 wght100 ROND50">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght100-ROND100.ufo" name="32 100 100" familyname="Allo Variable" stylename="opsz32 wght100 ROND100">
+    <source filename="masters/Allo-opsz32-wght100-ROND100.ufo" name="32 100 100" familyname="AlloRU Variable" stylename="opsz32 wght100 ROND100">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght400-ROND0.ufo" name="32 400 0" familyname="Allo Variable" stylename="opsz32 wght400 ROND0">
+    <source filename="masters/Allo-opsz32-wght400-ROND0.ufo" name="32 400 0" familyname="AlloRU Variable" stylename="opsz32 wght400 ROND0">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght400-ROND50.ufo" name="32 400 50" familyname="Allo Variable" stylename="opsz32 wght400 ROND50">
+    <source filename="masters/Allo-opsz32-wght400-ROND50.ufo" name="32 400 50" familyname="AlloRU Variable" stylename="opsz32 wght400 ROND50">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght400-ROND100.ufo" name="32 400 100" familyname="Allo Variable" stylename="opsz32 wght400 ROND100">
+    <source filename="masters/Allo-opsz32-wght400-ROND100.ufo" name="32 400 100" familyname="AlloRU Variable" stylename="opsz32 wght400 ROND100">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght580-ROND0.ufo" name="32 580 0" familyname="Allo Variable" stylename="opsz32 wght580 ROND0">
+    <source filename="masters/Allo-opsz32-wght580-ROND0.ufo" name="32 580 0" familyname="AlloRU Variable" stylename="opsz32 wght580 ROND0">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght580-ROND50.ufo" name="32 580 50" familyname="Allo Variable" stylename="opsz32 wght580 ROND50">
+    <source filename="masters/Allo-opsz32-wght580-ROND50.ufo" name="32 580 50" familyname="AlloRU Variable" stylename="opsz32 wght580 ROND50">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght580-ROND50.ufo" name="32 580 10" familyname="Allo Variable" stylename="opsz32 wght580 ROND50" layer="ROND 10">
+    <source filename="masters/Allo-opsz32-wght580-ROND50.ufo" name="32 580 10" familyname="AlloRU Variable" stylename="opsz32 wght580 ROND50" layer="ROND 10">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="10"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght580-ROND50.ufo" name="32 580 30" familyname="Allo Variable" stylename="opsz32 wght580 ROND50" layer="ROND 30">
+    <source filename="masters/Allo-opsz32-wght580-ROND50.ufo" name="32 580 30" familyname="AlloRU Variable" stylename="opsz32 wght580 ROND50" layer="ROND 30">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="30"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght580-ROND100.ufo" name="32 580 100" familyname="Allo Variable" stylename="opsz32 wght580 ROND100">
+    <source filename="masters/Allo-opsz32-wght580-ROND100.ufo" name="32 580 100" familyname="AlloRU Variable" stylename="opsz32 wght580 ROND100">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght900-ROND0.ufo" name="32 900 0" familyname="Allo Variable" stylename="opsz32 wght900 ROND0">
+    <source filename="masters/Allo-opsz32-wght900-ROND0.ufo" name="32 900 0" familyname="AlloRU Variable" stylename="opsz32 wght900 ROND0">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght900-ROND50.ufo" name="32 900 50" familyname="Allo Variable" stylename="opsz32 wght900 ROND50">
+    <source filename="masters/Allo-opsz32-wght900-ROND50.ufo" name="32 900 50" familyname="AlloRU Variable" stylename="opsz32 wght900 ROND50">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght900-ROND50.ufo" name="32 900 10" familyname="Allo Variable" stylename="opsz32 wght900 ROND50" layer="ROND 10">
+    <source filename="masters/Allo-opsz32-wght900-ROND50.ufo" name="32 900 10" familyname="AlloRU Variable" stylename="opsz32 wght900 ROND50" layer="ROND 10">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="10"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght900-ROND50.ufo" name="32 900 30" familyname="Allo Variable" stylename="opsz32 wght900 ROND50" layer="ROND 30">
+    <source filename="masters/Allo-opsz32-wght900-ROND50.ufo" name="32 900 30" familyname="AlloRU Variable" stylename="opsz32 wght900 ROND50" layer="ROND 30">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="30"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz32-wght900-ROND100.ufo" name="32 900 100" familyname="Allo Variable" stylename="opsz32 wght900 ROND100">
+    <source filename="masters/Allo-opsz32-wght900-ROND100.ufo" name="32 900 100" familyname="AlloRU Variable" stylename="opsz32 wght900 ROND100">
       <location>
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght100-ROND0.ufo" name="9 100 0" familyname="Allo Variable" stylename="opsz9 wght100 ROND0">
+    <source filename="masters/Allo-opsz9-wght100-ROND0.ufo" name="9 100 0" familyname="AlloRU Variable" stylename="opsz9 wght100 ROND0">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght100-ROND50.ufo" name="9 100 50" familyname="Allo Variable" stylename="opsz9 wght100 ROND50">
+    <source filename="masters/Allo-opsz9-wght100-ROND50.ufo" name="9 100 50" familyname="AlloRU Variable" stylename="opsz9 wght100 ROND50">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght100-ROND100.ufo" name="9 100 100" familyname="Allo Variable" stylename="opsz9 wght100 ROND100">
+    <source filename="masters/Allo-opsz9-wght100-ROND100.ufo" name="9 100 100" familyname="AlloRU Variable" stylename="opsz9 wght100 ROND100">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght400-ROND0.ufo" name="9 400 0" familyname="Allo Variable" stylename="opsz9 wght400 ROND0">
+    <source filename="masters/Allo-opsz9-wght400-ROND0.ufo" name="9 400 0" familyname="AlloRU Variable" stylename="opsz9 wght400 ROND0">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght400-ROND50.ufo" name="9 400 50" familyname="Allo Variable" stylename="opsz9 wght400 ROND50">
+    <source filename="masters/Allo-opsz9-wght400-ROND50.ufo" name="9 400 50" familyname="AlloRU Variable" stylename="opsz9 wght400 ROND50">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght400-ROND100.ufo" name="9 400 100" familyname="Allo Variable" stylename="opsz9 wght400 ROND100">
+    <source filename="masters/Allo-opsz9-wght400-ROND100.ufo" name="9 400 100" familyname="AlloRU Variable" stylename="opsz9 wght400 ROND100">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght580-ROND0.ufo" name="9 580 0" familyname="Allo Variable" stylename="opsz9 wght580 ROND0">
+    <source filename="masters/Allo-opsz9-wght580-ROND0.ufo" name="9 580 0" familyname="AlloRU Variable" stylename="opsz9 wght580 ROND0">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght580-ROND50.ufo" name="9 580 50" familyname="Allo Variable" stylename="opsz9 wght580 ROND50">
+    <source filename="masters/Allo-opsz9-wght580-ROND50.ufo" name="9 580 50" familyname="AlloRU Variable" stylename="opsz9 wght580 ROND50">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght580-ROND100.ufo" name="9 580 100" familyname="Allo Variable" stylename="opsz9 wght580 ROND100">
+    <source filename="masters/Allo-opsz9-wght580-ROND100.ufo" name="9 580 100" familyname="AlloRU Variable" stylename="opsz9 wght580 ROND100">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="100"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght900-ROND0.ufo" name="9 900 0" familyname="Allo Variable" stylename="opsz9 wght900 ROND0">
+    <source filename="masters/Allo-opsz9-wght900-ROND0.ufo" name="9 900 0" familyname="AlloRU Variable" stylename="opsz9 wght900 ROND0">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght900-ROND50.ufo" name="9 900 50" familyname="Allo Variable" stylename="opsz9 wght900 ROND50">
+    <source filename="masters/Allo-opsz9-wght900-ROND50.ufo" name="9 900 50" familyname="AlloRU Variable" stylename="opsz9 wght900 ROND50">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="50"/>
       </location>
     </source>
-    <source filename="masters/Allo-opsz9-wght900-ROND100.ufo" name="9 900 100" familyname="Allo Variable" stylename="opsz9 wght900 ROND100">
+    <source filename="masters/Allo-opsz9-wght900-ROND100.ufo" name="9 900 100" familyname="AlloRU Variable" stylename="opsz9 wght900 ROND100">
       <location>
         <dimension name="Optical size" xvalue="9"/>
         <dimension name="Weight" xvalue="900"/>
@@ -438,126 +438,126 @@
     </source>
   </sources>
   <instances>
-    <instance familyname="Allo Variable" stylename="Thin" postscriptfontname="AlloVariable-Thin">
+    <instance familyname="AlloRU Variable" stylename="Thin" postscriptfontname="AlloRUVariable-Thin">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="100"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="ExtraLight" postscriptfontname="AlloVariable-ExtraLight">
+    <instance familyname="AlloRU Variable" stylename="ExtraLight" postscriptfontname="AlloRUVariable-ExtraLight">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="200"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Light" postscriptfontname="AlloVariable-Light">
+    <instance familyname="AlloRU Variable" stylename="Light" postscriptfontname="AlloRUVariable-Light">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="300"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Regular" postscriptfontname="AlloVariable-Regular">
+    <instance familyname="AlloRU Variable" stylename="Regular" postscriptfontname="AlloRUVariable-Regular">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="400"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Medium" postscriptfontname="AlloVariable-Medium">
+    <instance familyname="AlloRU Variable" stylename="Medium" postscriptfontname="AlloRUVariable-Medium">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="500"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="SemiBold" postscriptfontname="AlloVariable-SemiBold">
+    <instance familyname="AlloRU Variable" stylename="SemiBold" postscriptfontname="AlloRUVariable-SemiBold">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="600"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Bold" postscriptfontname="AlloVariable-Bold">
+    <instance familyname="AlloRU Variable" stylename="Bold" postscriptfontname="AlloRUVariable-Bold">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="700"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="ExtraBold" postscriptfontname="AlloVariable-ExtraBold">
+    <instance familyname="AlloRU Variable" stylename="ExtraBold" postscriptfontname="AlloRUVariable-ExtraBold">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="800"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Black" postscriptfontname="AlloVariable-Black">
+    <instance familyname="AlloRU Variable" stylename="Black" postscriptfontname="AlloRUVariable-Black">
       <location>
         <dimension name="Optical size" uservalue="14"/>
         <dimension name="Weight" uservalue="900"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display Thin" postscriptfontname="AlloVariable-DisplayThin">
+    <instance familyname="AlloRU Variable" stylename="Display Thin" postscriptfontname="AlloRUVariable-DisplayThin">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="100"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display ExtraLight" postscriptfontname="AlloVariable-DisplayExtraLight">
+    <instance familyname="AlloRU Variable" stylename="Display ExtraLight" postscriptfontname="AlloRUVariable-DisplayExtraLight">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="200"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display Light" postscriptfontname="AlloVariable-DisplayLight">
+    <instance familyname="AlloRU Variable" stylename="Display Light" postscriptfontname="AlloRUVariable-DisplayLight">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="300"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display Regular" postscriptfontname="AlloVariable-DisplayRegular">
+    <instance familyname="AlloRU Variable" stylename="Display Regular" postscriptfontname="AlloRUVariable-DisplayRegular">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="400"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display Medium" postscriptfontname="AlloVariable-DisplayMedium">
+    <instance familyname="AlloRU Variable" stylename="Display Medium" postscriptfontname="AlloRUVariable-DisplayMedium">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="500"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display SemiBold" postscriptfontname="AlloVariable-DisplaySemiBold">
+    <instance familyname="AlloRU Variable" stylename="Display SemiBold" postscriptfontname="AlloRUVariable-DisplaySemiBold">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="600"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display Bold" postscriptfontname="AlloVariable-DisplayBold">
+    <instance familyname="AlloRU Variable" stylename="Display Bold" postscriptfontname="AlloRUVariable-DisplayBold">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="700"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display ExtraBold" postscriptfontname="AlloVariable-DisplayExtraBold">
+    <instance familyname="AlloRU Variable" stylename="Display ExtraBold" postscriptfontname="AlloRUVariable-DisplayExtraBold">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="800"/>
         <dimension name="Roundness" uservalue="50"/>
       </location>
     </instance>
-    <instance familyname="Allo Variable" stylename="Display Black" postscriptfontname="AlloVariable-DisplayBlack">
+    <instance familyname="AlloRU Variable" stylename="Display Black" postscriptfontname="AlloRUVariable-DisplayBlack">
       <location>
         <dimension name="Optical size" uservalue="32"/>
         <dimension name="Weight" uservalue="900"/>

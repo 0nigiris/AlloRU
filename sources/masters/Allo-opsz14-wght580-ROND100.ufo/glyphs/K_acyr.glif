@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kacyr" format="2">
+  <advance width="1421"/>
+  <unicode hex="041A"/>
+  <outline>
+    <contour>
+      <point x="273.518" y="0.0" type="line"/>
+      <point x="199.816" y="0.0"/>
+      <point x="140.0" y="59.816"/>
+      <point x="140.0" y="133.518" type="curve"/>
+      <point x="140.0" y="1356.482" type="line"/>
+      <point x="140.0" y="1430.184"/>
+      <point x="199.816" y="1490.0"/>
+      <point x="273.518" y="1490.0" type="curve"/>
+      <point x="273.518" y="1490.0" type="line"/>
+      <point x="347.221" y="1490.0"/>
+      <point x="407.037" y="1430.184"/>
+      <point x="407.037" y="1356.482" type="curve"/>
+      <point x="407.037" y="870.159" type="line"/>
+      <point x="591.198" y="870.159" type="line"/>
+      <point x="979.119" y="1411.855" type="line"/>
+      <point x="1020.474" y="1469.604"/>
+      <point x="1060.166" y="1490.0"/>
+      <point x="1131.195" y="1490.0" type="curve"/>
+      <point x="1193.998" y="1490.0" type="line"/>
+      <point x="1281.721" y="1490.0"/>
+      <point x="1310.454" y="1432.853"/>
+      <point x="1258.134" y="1362.441" type="curve"/>
+      <point x="814.835" y="765.84" type="line"/>
+      <point x="1283.718" y="127.8" type="line"/>
+      <point x="1335.561" y="57.254"/>
+      <point x="1306.584" y="0.0"/>
+      <point x="1219.038" y="0.0" type="curve"/>
+      <point x="1156.317" y="0.0" type="line"/>
+      <point x="1085.464" y="0.0"/>
+      <point x="1045.829" y="20.316"/>
+      <point x="1004.46" y="77.839" type="curve"/>
+      <point x="593.438" y="649.361" type="line"/>
+      <point x="407.037" y="649.361" type="line"/>
+      <point x="407.037" y="133.518" type="line"/>
+      <point x="407.037" y="59.816"/>
+      <point x="347.221" y="0.0"/>
+      <point x="273.518" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

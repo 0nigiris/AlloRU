@@ -7,11 +7,11 @@
     <key>capHeight</key>
     <integer>1490</integer>
     <key>copyright</key>
-    <string>Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)</string>
+    <string>Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter). Cyrillic: AlloRU (https://github.com/0nigiris/AlloRU)</string>
     <key>descender</key>
     <integer>-494</integer>
     <key>familyName</key>
-    <string>Allo</string>
+    <string>AlloRU</string>
     <key>italicAngle</key>
     <integer>-9</integer>
     <key>openTypeHeadCreated</key>
@@ -38,11 +38,11 @@
     <key>openTypeNameManufacturerURL</key>
     <string>https://joshpuckett.me</string>
     <key>openTypeNamePreferredFamilyName</key>
-    <string>Allo</string>
+    <string>AlloRU</string>
     <key>openTypeNamePreferredSubfamilyName</key>
     <string>Bold Oblique</string>
     <key>openTypeNameUniqueID</key>
-    <string>Allo Bold Oblique</string>
+    <string>AlloRU Bold Oblique</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>
@@ -135,11 +135,11 @@
     <key>postscriptFamilyOtherBlues</key>
     <array/>
     <key>postscriptFontName</key>
-    <string>Allo-BoldOblique</string>
+    <string>AlloRU-BoldOblique</string>
     <key>postscriptForceBold</key>
     <false/>
     <key>postscriptFullName</key>
-    <string>Allo Bold Oblique</string>
+    <string>AlloRU Bold Oblique</string>
     <key>postscriptIsFixedPitch</key>
     <false/>
     <key>postscriptOtherBlues</key>
@@ -161,7 +161,7 @@
     <key>postscriptWeightName</key>
     <string>Bold</string>
     <key>styleMapFamilyName</key>
-    <string>Allo</string>
+    <string>AlloRU</string>
     <key>styleMapStyleName</key>
     <string>bold italic</string>
     <key>styleName</key>

@@ -28,6 +28,7 @@
       <string>Abrevedotbelow</string>
       <string>backslash</string>
       <string>warningSign</string>
+      <string>uni0410</string>
     </array>
     <key>public.kern1.B</key>
     <array>
@@ -35,6 +36,7 @@
       <string>germandbls</string>
       <string>baht</string>
       <string>bitcoin</string>
+      <string>uni0412</string>
     </array>
     <key>public.kern1.C</key>
     <array>
@@ -44,6 +46,7 @@
       <string>Ccircumflex</string>
       <string>Cdotaccent</string>
       <string>Ccaron</string>
+      <string>uni0421</string>
     </array>
     <key>public.kern1.D</key>
     <array>
@@ -73,6 +76,7 @@
       <string>copyright</string>
       <string>circlewhite</string>
       <string>Eth</string>
+      <string>uni041E</string>
     </array>
     <key>public.kern1.E</key>
     <array>
@@ -97,6 +101,8 @@
       <string>Ecircumflexdotbelow</string>
       <string>OE</string>
       <string>option</string>
+      <string>uni0415</string>
+      <string>uni0401</string>
     </array>
     <key>public.kern1.F</key>
     <array>
@@ -148,6 +154,9 @@
       <string>bar</string>
       <string>paragraph</string>
       <string>exclamdown.case</string>
+      <string>uni041C</string>
+      <string>uni041D</string>
+      <string>uni0406</string>
     </array>
     <key>public.kern1.H.dnom</key>
     <array>
@@ -164,6 +173,7 @@
       <string>Itilde</string>
       <string>Imacron</string>
       <string>Ibreve</string>
+      <string>uni0407</string>
     </array>
     <key>public.kern1.J</key>
     <array>
@@ -182,6 +192,7 @@
       <string>Uogonek</string>
       <string>Udotbelow</string>
       <string>Uhookabove</string>
+      <string>uni0408</string>
     </array>
     <key>public.kern1.K</key>
     <array>
@@ -210,6 +221,7 @@
     <array>
       <string>P</string>
       <string>peso</string>
+      <string>uni0420</string>
     </array>
     <key>public.kern1.R</key>
     <array>
@@ -228,6 +240,7 @@
       <string>Scommaaccent</string>
       <string>Germandbls</string>
       <string>dollar</string>
+      <string>uni0405</string>
     </array>
     <key>public.kern1.T</key>
     <array>
@@ -236,6 +249,7 @@
       <string>Tcaron</string>
       <string>uni021A</string>
       <string>Tbar</string>
+      <string>uni0422</string>
     </array>
     <key>public.kern1.Uhorn</key>
     <array>
@@ -258,6 +272,7 @@
     <key>public.kern1.X</key>
     <array>
       <string>X</string>
+      <string>uni0425</string>
     </array>
     <key>public.kern1.Y</key>
     <array>
@@ -311,6 +326,7 @@
       <string>nacute</string>
       <string>ncommaaccent</string>
       <string>ncaron</string>
+      <string>uni0430</string>
     </array>
     <key>public.kern1.a.sups</key>
     <array>
@@ -355,6 +371,7 @@
       <string>ccircumflex</string>
       <string>cdotaccent</string>
       <string>ccaron</string>
+      <string>uni0441</string>
     </array>
     <key>public.kern1.colon</key>
     <array>
@@ -496,6 +513,8 @@
       <string>ij</string>
       <string>j</string>
       <string>jcircumflex</string>
+      <string>uni0456</string>
+      <string>uni0458</string>
     </array>
     <key>public.kern1.idieresis</key>
     <array>
@@ -503,6 +522,7 @@
       <string>itilde</string>
       <string>imacron</string>
       <string>ibreve</string>
+      <string>uni0457</string>
     </array>
     <key>public.kern1.k</key>
     <array>
@@ -590,6 +610,10 @@
       <string>p</string>
       <string>eth</string>
       <string>cent</string>
+      <string>uni0435</string>
+      <string>uni0451</string>
+      <string>uni043E</string>
+      <string>uni0440</string>
     </array>
     <key>public.kern1.o.sups</key>
     <array>
@@ -676,6 +700,7 @@
       <string>scedilla</string>
       <string>scaron</string>
       <string>scommaaccent</string>
+      <string>uni0455</string>
     </array>
     <key>public.kern1.s.sups</key>
     <array>
@@ -825,6 +850,7 @@
       <string>ydotbelow</string>
       <string>yhookabove</string>
       <string>ytilde</string>
+      <string>uni0443</string>
     </array>
     <key>public.kern1.w</key>
     <array>
@@ -834,6 +860,7 @@
     <key>public.kern1.x</key>
     <array>
       <string>x</string>
+      <string>uni0445</string>
     </array>
     <key>public.kern1.z</key>
     <array>
@@ -888,6 +915,7 @@
       <string>Abrevedotbelow</string>
       <string>AE</string>
       <string>warningSign</string>
+      <string>uni0410</string>
     </array>
     <key>public.kern2.B</key>
     <array>
@@ -976,6 +1004,13 @@
       <string>numero</string>
       <string>exclamdown.case</string>
       <string>questiondown.case</string>
+      <string>uni0412</string>
+      <string>uni0415</string>
+      <string>uni0401</string>
+      <string>uni041C</string>
+      <string>uni041D</string>
+      <string>uni0420</string>
+      <string>uni0406</string>
     </array>
     <key>public.kern2.C</key>
     <array>
@@ -1019,6 +1054,8 @@
       <string>at.case</string>
       <string>copyright</string>
       <string>circlewhite</string>
+      <string>uni041E</string>
+      <string>uni0421</string>
     </array>
     <key>public.kern2.Dcroat</key>
     <array>
@@ -1031,11 +1068,13 @@
       <string>Itilde</string>
       <string>Imacron</string>
       <string>Ibreve</string>
+      <string>uni0407</string>
     </array>
     <key>public.kern2.J</key>
     <array>
       <string>J</string>
       <string>Jcircumflex</string>
+      <string>uni0408</string>
     </array>
     <key>public.kern2.S</key>
     <array>
@@ -1046,6 +1085,7 @@
       <string>Scaron</string>
       <string>Scommaaccent</string>
       <string>dollar</string>
+      <string>uni0405</string>
     </array>
     <key>public.kern2.T</key>
     <array>
@@ -1055,6 +1095,7 @@
       <string>uni021A</string>
       <string>option</string>
       <string>Tbar</string>
+      <string>uni0422</string>
     </array>
     <key>public.kern2.U</key>
     <array>
@@ -1091,6 +1132,7 @@
     <key>public.kern2.X</key>
     <array>
       <string>X</string>
+      <string>uni0425</string>
     </array>
     <key>public.kern2.Y</key>
     <array>
@@ -1135,6 +1177,7 @@
       <string>aring</string>
       <string>atilde</string>
       <string>ae</string>
+      <string>uni0430</string>
     </array>
     <key>public.kern2.approxequal</key>
     <array>
@@ -1294,6 +1337,7 @@
       <string>ihookabove</string>
       <string>idotbelow</string>
       <string>ij</string>
+      <string>uni0456</string>
     </array>
     <key>public.kern2.idieresis</key>
     <array>
@@ -1301,12 +1345,14 @@
       <string>itilde</string>
       <string>imacron</string>
       <string>ibreve</string>
+      <string>uni0457</string>
     </array>
     <key>public.kern2.j</key>
     <array>
       <string>jdotless</string>
       <string>j</string>
       <string>jcircumflex</string>
+      <string>uni0458</string>
     </array>
     <key>public.kern2.m</key>
     <array>
@@ -1323,6 +1369,7 @@
       <string>rcommaaccent</string>
       <string>rcaron</string>
       <string>kgreenlandic</string>
+      <string>uni0440</string>
     </array>
     <key>public.kern2.nine.1</key>
     <array>
@@ -1413,6 +1460,10 @@
       <string>q</string>
       <string>eth</string>
       <string>cent</string>
+      <string>uni0435</string>
+      <string>uni0451</string>
+      <string>uni043E</string>
+      <string>uni0441</string>
     </array>
     <key>public.kern2.o.sups</key>
     <array>
@@ -1495,6 +1546,7 @@
       <string>scedilla</string>
       <string>scaron</string>
       <string>scommaaccent</string>
+      <string>uni0455</string>
     </array>
     <key>public.kern2.s.sups</key>
     <array>
@@ -1628,6 +1680,7 @@
       <string>ydotbelow</string>
       <string>yhookabove</string>
       <string>ytilde</string>
+      <string>uni0443</string>
     </array>
     <key>public.kern2.w</key>
     <array>
@@ -1637,6 +1690,7 @@
     <key>public.kern2.x</key>
     <array>
       <string>x</string>
+      <string>uni0445</string>
     </array>
     <key>public.kern2.z</key>
     <array>

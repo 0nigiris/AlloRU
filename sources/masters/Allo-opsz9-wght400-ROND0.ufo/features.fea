@@ -1,5 +1,6 @@
 languagesystem DFLT dflt;
 languagesystem latn dflt;
+languagesystem cyrl dflt;
 
 @FIG = [zero one two three four five six seven eight nine];
 @TF = [zero.tf one.tf two.tf three.tf four.tf five.tf six.tf seven.tf eight.tf nine.tf];
